@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Yadav | AWS Serverless Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+            padding: 50px 15px;
+        }
+        .card {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0002;
+        }
+        h1 { color: #232f3e; }
+        button {
+            background: #ff9900;
+            color: #232f3e;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        pre {
+            text-align: left;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>AWS Lambda & Serverless API</h1>
+        <h2>Created by Harsh Yadav</h2>
+        <p>BCA | AWS Cloud Project</p>
+        <p>My First Serverless Website</p>
+
+        <button onclick="testAPI()">Test Serverless API</button>
+        <pre id="result">Click the button to test API.</pre>
+    </div>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById("result");
+            result.textContent = "Loading...";
+
+            try {
+                const response = await fetch(
+                    "https://aryq4bu3na.execute-api.ap-south-1.amazonaws.com/hello"
+                );
+                const data = await response.json();
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                result.textContent = "API Error: " + error.message;
+            }
+        }
+    </script>
+</body>
+</html>
