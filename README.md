@@ -28,9 +28,12 @@ User → S3 Static Website → API Gateway → AWS Lambda → JSON Response
 - JSON response displayed on the website
 
 ## Project Files
-- `lambda_function.py` – Lambda function code
-- `index.html` – Website frontend
-- `screenshots/` – Project screenshots
+- README.md – Project documentation
+- lambda_function.py – AWS Lambda code
+- index.html – Website frontend
+- api-gateway.png – API Gateway screenshot
+- lambda-test.png – Lambda test screenshot
+- s3-website.png – S3 website screenshot
 
 ## Learning Outcomes
 - Understanding serverless computing
